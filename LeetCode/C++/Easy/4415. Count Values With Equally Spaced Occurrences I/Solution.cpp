@@ -3,7 +3,7 @@ public:
     int countSpecialIntegers(vector<int>& nums) {
 
         map<int,int>m;
-        vector<int> ans;
+        
         int cnt=0;
 
         for(auto i:nums){
@@ -11,6 +11,7 @@ public:
         }
         for(auto x:m){
             if(x.second==3){
+                vector<int> ans;
                 for(int i=0;i<nums.size();i++){
                     if(nums[i]==x.first){
                         ans.push_back(i);
