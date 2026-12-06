@@ -1,6 +1,6 @@
 # 📝 1822. Sign of the Product of an Array (LeetCode)
 
-🔗 [Problem Link](https://leetcode.com/problems/sign-of-the-product-of-an-array/)
+🔗 [Problem Link](https://leetcode.com/problems/sign-of-the-product-of-an-array)
 
 ![Difficulty](https://img.shields.io/badge/Difficulty-Easy-brightgreen) ![Language](https://img.shields.io/badge/Language-C++-blue)
 
