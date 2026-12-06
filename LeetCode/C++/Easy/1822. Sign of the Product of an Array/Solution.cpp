@@ -13,7 +13,7 @@ class Solution {
     }
 public:
     int arraySign(vector<int>& nums) {
-         product=1;
+        long long product=1;
         for(int i=0;i<nums.size();i++){
             product=product*nums[i];
 
