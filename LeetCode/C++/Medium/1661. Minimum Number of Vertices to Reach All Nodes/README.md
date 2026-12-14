@@ -8,8 +8,8 @@
 Graph Theory, Directed Acyclic Graph
 
 ### 🚀 Performance
-- **Runtime:** N/A
-- **Memory:** N/A
+- **Runtime:** 4 ms
+- **Memory:** 99.1 MB
 
 ---
 
