@@ -204,7 +204,7 @@ Track your progress on the Curated 100hrs DSA core interview preparation list.
 - [ ] Consistent Strings
 - [ ] Base 7
 - [ ] Convert to Hexadecimal
-- [x] [Add Strings](./C++/Easy/415. Add Strings/)
+- [x] [Add Strings](./C++/Easy/Add Strings/)
 - [ ] Binary Addition
 - [ ] Excel Sheet Column Number
 - [ ] Excel Sheet Column Title
