@@ -3,7 +3,7 @@ public:
     int getCommon(vector<int>& nums1, vector<int>& nums2) {
 
         for(int i=0;i<nums1.size();i++){
-            int s=0,e=nums2.size();
+            int s=0,e=nums2.size()-1;
            while(s<=e){
             int mid=(s+e)/2;
 
