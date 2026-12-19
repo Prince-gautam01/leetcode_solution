@@ -12,7 +12,7 @@ public:
             int j=0;
             while( j<str.size()){
                 if(k>=n){
-                    return true;
+                    return false;
                 }
                if( str[j]==s[k]){
                     k++;
