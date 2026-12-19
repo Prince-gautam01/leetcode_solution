@@ -16,6 +16,8 @@ public:
         //     }
         // }
 
+        int cnt
+
         for(int i=0;i<words.size();i++){
             string str=words[i];
             for(int j=0;j<str.size();j++){
