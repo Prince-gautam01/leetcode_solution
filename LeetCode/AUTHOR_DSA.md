@@ -3,7 +3,7 @@
 Track your progress on the Curated 100hrs DSA core interview preparation list.
 
 ## Progress
-- **Completed:** 7 / 238 (2.9%)
+- **Completed:** 8 / 238 (3.4%)
 
 ---
 
@@ -17,7 +17,7 @@ Track your progress on the Curated 100hrs DSA core interview preparation list.
 - [ ] Add Digits
 
 ### 📂 MODULE  2.2: SPECIAL NUMBER IDENTITIES A
-- [ ] Harshad Number
+- [x] [Harshad Number](./C++/Easy/Harshad Number/)
 - [ ] Check if Number is Fascinating
 - [ ] Rotated Digits
 - [ ] Happy Number
