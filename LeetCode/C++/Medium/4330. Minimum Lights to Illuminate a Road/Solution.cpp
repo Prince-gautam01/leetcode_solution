@@ -20,7 +20,8 @@ public:
         for(int i=0;i<n;i++){
             if(lights[i]==0 && visible[i]==0){
                 cnt++;
-                int a=min(n-1,i+1);
+                int pos=min(n-1,i+1);
+                int a=min(n-1,pos+1);
                 int b=max(0,i-1);
 
                 for(int j=b;j<=a;j++){
